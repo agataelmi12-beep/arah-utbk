@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Arah UTBK – Pendamping Belajar UTBK</title>
+<meta name="claude:search" content="Halaman latihan soal UTBK dengan empat kategori: TPS, Literasi Bahasa Indonesia, Literasi Bahasa Inggris, dan Penalaran Matematika, masing-masing 30 soal pilihan ganda. Setelah selesai, halaman menampilkan nilai, jumlah benar dan salah, serta pembahasan. Tampilan biru dengan aksen oranye, mirip aplikasi kuis belajar.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f7fc;--card:#fff;--tx:#14213d;--mut:#5b6b8c;--pri:#1d4ed8;--acc:#f97316;--ok:#15803d;--okb:#dcfce7;--no:#b91c1c;--nob:#fee2e2;--bd:#d9e2f2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1626;--card:#16223a;--tx:#e8eefc;--mut:#9fb0d0;--pri:#6d9bff;--acc:#fb923c;--ok:#86efac;--okb:#14351f;--no:#fca5a5;--nob:#3b1717;--bd:#2a3a5c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1626;--card:#16223a;--tx:#e8eefc;--mut:#9fb0d0;--pri:#6d9bff;--acc:#fb923c;--ok:#86efac;--okb:#14351f;--no:#fca5a5;--nob:#3b1717;--bd:#2a3a5c}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Poppins,system-ui,sans-serif;line-height:1.55}
+.w{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.5rem;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 18px;font-size:.92rem}
+.xp{display:inline-block;background:var(--acc);color:#fff;border-radius:99px;padding:2px 12px;font-weight:600;font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px}
+.cat{cursor:pointer;text-align:left;font:inherit;color:inherit}.cat:hover{border-color:var(--pri)}
+.cat b{display:block;font-size:1.02rem}.cat span{color:var(--mut);font-size:.85rem}
+.btn{background:var(--pri);color:#fff;border:0;border-radius:10px;padding:10px 18px;font:600 .95rem Poppins,system-ui,sans-serif;cursor:pointer}
+.btn.o{background:transparent;color:var(--pri);border:1px solid var(--pri)}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;margin:10px 0 16px}.bar i{display:block;height:100%;background:var(--acc)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 14px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--pri)}.opt.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}.opt.no{background:var(--nob);border-color:var(--no);color:var(--no)}
+.ex{margin-top:12px;padding:10px 14px;border-left:4px solid var(--acc);background:var(--card);border-radius:8px;font-size:.92rem}
+.big{font-size:3rem;font-weight:700;color:var(--pri);line-height:1}
+.rv{border-top:1px solid var(--bd);padding:12px 0;font-size:.92rem}.rv .t{font-weight:600}
+.g{color:var(--ok)}.r{color:var(--no)}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center;justify-content:space-between}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--bd)}.nav b{color:var(--pri);font-size:1.1rem}.nav a{color:var(--tx);text-decoration:none;margin-left:14px;font-size:.88rem}.nav a:hover{color:var(--acc)}
+.hero{text-align:center;padding:44px 16px 28px;max-width:760px;margin:0 auto}.hero h1{font-size:1.9rem;line-height:1.25}.hero h1 em{color:var(--acc);font-style:normal}.hero p{color:var(--mut)}
+.a{display:inline-block;text-decoration:none}.sec{max-width:760px;margin:0 auto;padding:24px 16px}.sec h2{margin:0 0 12px;font-size:1.3rem}
+.st{text-align:center}.st b{display:block;font-size:1.5rem;color:var(--pri)}.st span{font-size:.8rem;color:var(--mut)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0;color:var(--mut);font-size:.92rem}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#22a559;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:6}
+footer{text-align:center;color:var(--mut);font-size:.82rem;padding:24px 16px 90px}
+body{background:radial-gradient(900px 420px at 50% -80px,color-mix(in srgb,var(--pri) 22%,transparent),transparent),var(--bg)}
+.nav{backdrop-filter:blur(10px);background:color-mix(in srgb,var(--card) 85%,transparent)}.nav b{font-size:1.2rem;letter-spacing:-.3px}
+.hero{padding:64px 16px 40px}.hero h1{font-size:clamp(2rem,6vw,3rem);font-weight:700;letter-spacing:-1px}.hero h1 em{background:linear-gradient(90deg,var(--acc),#ef4444);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:1.02rem;max-width:520px;margin:12px auto 24px}
+.pill{display:inline-block;background:color-mix(in srgb,var(--acc) 16%,transparent);color:var(--acc);border-radius:99px;padding:4px 14px;font-size:.8rem;font-weight:600;margin-bottom:14px}
+.btn{background:linear-gradient(135deg,var(--pri),#3b82f6);box-shadow:0 6px 16px color-mix(in srgb,var(--pri) 35%,transparent);transition:transform .15s,box-shadow .15s}.btn:hover{transform:translateY(-2px)}.btn.o{background:transparent;box-shadow:none}.hero .btn.a{background:linear-gradient(135deg,var(--acc),#ef4444);box-shadow:0 8px 20px color-mix(in srgb,var(--acc) 40%,transparent);padding:13px 28px;font-size:1rem;margin:4px}.hero .btn.o{border:1px solid var(--pri);color:var(--pri)}
+.card{border-radius:18px;box-shadow:0 4px 18px rgba(20,33,61,.07);transition:transform .2s,box-shadow .2s,border-color .2s}.grid>.card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(20,33,61,.14)}
+.ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;font-style:normal;font-size:1.5rem;margin-bottom:10px;background:color-mix(in srgb,var(--pri) 14%,transparent)}
+.sec h2{position:relative;padding-bottom:8px}.sec h2:after{content:"";position:absolute;left:0;bottom:0;width:44px;height:4px;border-radius:4px;background:var(--acc)}
+.bar{height:10px;border-radius:10px}.bar i{background:linear-gradient(90deg,var(--acc),#fbbf24);border-radius:10px;transition:width .3s}
+.opt{border-radius:12px;border-width:2px;transition:transform .12s,border-color .12s}.opt:hover:not(:disabled){transform:translateX(4px)}
+.big{background:linear-gradient(135deg,var(--pri),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:4rem}
+.st b{font-size:1.8rem}.plan{border-top:4px solid var(--acc)}
+@media (prefers-reduced-motion:no-preference){.hero,.card{animation:up .5s ease both}@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}}
+.wa{background:linear-gradient(135deg,#22c55e,#15803d)}
+.go{cursor:pointer}.go:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}.hint{margin-top:10px;font-size:.82rem;font-weight:600;color:var(--acc)}html{scroll-behavior:smooth}footer a{color:var(--pri);font-weight:600}
+</style>
+</head>
+<body>
+<nav class="nav"><b>Arah UTBK</b><span><a href="#fitur">Fitur</a><a href="#latihan">Latihan</a><a href="#progress">Progress</a><a href="#paket">Paket</a><a href="#faq">FAQ</a></span></nav>
+<header class="hero"><span class="pill">🎯 Gratis · 120 soal latihan</span><h1>Belajar UTBK jadi lebih <em>terarah</em></h1><p>Latihan soal, pantau progres, dan konsultasi langsung lewat WhatsApp. Mulai gratis dengan 120 soal latihan.</p><a class="btn a" href="#latihan">Mulai Latihan</a><a class="btn o a" href="#fitur">Lihat Fitur</a></header>
+<section class="sec" id="fitur"><h2>Fitur</h2><div class="grid"><div class="card"><i class="ic">💬</i><b>Konsultasi WhatsApp</b><br><span class="sub">Tanya strategi belajar dan pilihan jurusan.</span></div><div class="card"><i class="ic">🎓</i><b>Mentoring</b><br><span class="sub">Pendampingan belajar sesuai kebutuhan Anda.</span></div><div class="card"><i class="ic">✍️</i><b>Latihan 120 Soal</b><br><span class="sub">30 soal di tiap kategori, lengkap dengan pembahasan.</span></div><div class="card"><i class="ic">📈</i><b>Progress Tracker</b><br><span class="sub">XP, akurasi, dan badge yang terbuka seiring latihan.</span></div></div></section>
+<section id="latihan"><div class="w" id="app"></div></section>
+<section class="sec" id="progress"><h2>Progress Tracker</h2><div class="card"><div class="grid"><div class="st"><b id="sx">0</b><span>Total XP</span></div><div class="st"><b id="sd">0</b><span>Soal dijawab</span></div><div class="st"><b id="sa">0%</b><span>Akurasi</span></div><div class="st"><b id="sb">Beginner</b><span>Badge</span></div></div><p class="sub" style="margin:12px 0 0">Badge: Beginner (0 XP), Explorer (100), Fighter (300), Master (600), UTBK Legend (1000). Data hanya berlaku selama halaman terbuka.</p></div></section>
+<section class="sec" id="paket"><h2>Paket</h2><div class="grid"><div class="card plan"><span class="pill">Tersedia</span><br><b>Free</b><br><span class="sub">Latihan 4 kategori, nilai, dan pembahasan.</span></div><div class="card plan"><b>Premium Basic</b><br><span class="sub">Hubungi kami untuk detail dan harga.</span></div><div class="card plan"><b>Pro</b><br><span class="sub">Hubungi kami untuk detail dan harga.</span></div><div class="card plan"><b>Elite</b><br><span class="sub">Hubungi kami untuk detail dan harga.</span></div></div></section>
+<section class="sec" id="faq"><h2>FAQ</h2><details><summary>Apakah ini soal UTBK resmi?</summary><p>Bukan. Soal disusun sebagai latihan umum untuk melatih pola dan konsep.</p></details><details><summary>Berapa soal tiap kategori?</summary><p>30 soal untuk TPS, Literasi Bahasa Indonesia, Literasi Bahasa Inggris, dan Penalaran Matematika.</p></details><details><summary>Apakah XP saya tersimpan?</summary><p>Belum. XP dan progres kembali ke nol saat halaman dimuat ulang.</p></details><details><summary>Bagaimana cara konsultasi?</summary><p>Klik tombol WhatsApp di pojok kanan bawah.</p></details></section>
+<footer>© Arah UTBK · <a href="https://instagram.com/arahutbk" target="_blank" rel="noopener">Instagram</a> · <a href="https://tiktok.com/@arahutbk" target="_blank" rel="noopener">TikTok</a></footer>
+<a class="wa" href="https://wa.me/62856112794" target="_blank" rel="noopener">Chat WhatsApp</a>
+<script>
+// ---------- util ----------
+function rng(s){return function(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+var R;function ri(a,b){return a+Math.floor(R()*(b-a+1))}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(R()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function mk(q,ans,wr,ex){var w=[];wr.forEach(function(x){if(x!==ans&&w.indexOf(x)<0)w.push(x)});var o=sh([ans].concat(w.slice(0,3)));return{q:q,o:o,a:o.indexOf(ans),e:ex}}
+function f(n){return n.toLocaleString('id-ID')}
+function nw(a){var d=Math.max(1,Math.round(Math.abs(a)*.1)),c=[a+d,a-d,a+2*d,a-2*d,a+3*d,a+d+1].filter(function(x){return x>0&&x!==a});return sh(c).slice(0,3).map(f)}
+// ---------- TPS ----------
+function tps(){var L=[],i;
+for(i=0;i<18;i++){var t=i%6,s,ans,ex;
+if(t==0){var a=ri(2,9),d=ri(2,7);s=[0,1,2,3,4].map(function(k){return a+d*k});ans=a+5*d;ex='Beda tiap suku tetap '+d+', jadi suku berikutnya '+(a+4*d)+' + '+d+' = '+ans+'.'}
+if(t==1){var a=ri(1,4),q=ri(2,3);s=[0,1,2,3].map(function(k){return a*Math.pow(q,k)});ans=a*Math.pow(q,4);ex='Tiap suku dikali '+q+', jadi '+s[3]+' × '+q+' = '+ans+'.'}
+if(t==2){var c=ri(0,3);s=[1,2,3,4].map(function(k){return k*k+c});ans=25+c;ex='Pola n² + '+c+'. Suku ke-5: 25 + '+c+' = '+ans+'.'}
+if(t==3){var b=ri(1,5),d=ri(1,3),k=ri(1,3),x=b,dd=d;s=[x];for(var j=0;j<4;j++){x+=dd;dd+=k;s.push(x)}ans=x+dd;ex='Selisih antarsuku naik '+k+' setiap langkah, selisih berikutnya '+dd+', jadi '+x+' + '+dd+' = '+ans+'.'}
+if(t==4){var a=ri(2,9),b=ri(20,40),x=ri(2,5),y=ri(2,6);s=[a,b,a+x,b-y,a+2*x];ans=b-2*y;ex='Dua pola berselang-seling: suku ganjil +'+x+', suku genap −'+y+'. Berikutnya '+(b-y)+' − '+y+' = '+ans+'.'}
+if(t==5){var u=ri(1,4),v=ri(2,5);s=[u,v];for(var j=0;j<3;j++)s.push(s[j]+s[j+1]);ans=s[3]+s[4];ex='Tiap suku adalah jumlah dua suku sebelumnya: '+s[3]+' + '+s[4]+' = '+ans+'.'}
+L.push(mk('Lanjutan pola bilangan berikut: '+s.join(', ')+', …',f(ans),nw(ans),ex))}
+var N=[['mahasiswa','pelajar','rajin'],['dokter','tenaga medis','terlatih'],['kucing','hewan','berkaki empat'],['guru','pendidik','sabar'],['apel','buah','berserat']];
+for(i=0;i<4;i++){var n=N[i];L.push(mk('Semua '+n[0]+' adalah '+n[1]+'. Semua '+n[1]+' adalah '+n[2]+'. Kesimpulan yang pasti benar:','Semua '+n[0]+' adalah '+n[2],['Semua '+n[2]+' adalah '+n[0],'Sebagian '+n[2]+' bukan '+n[1],'Tidak ada '+n[0]+' yang '+n[2]],'Silogisme: A ⊂ B dan B ⊂ C, maka A ⊂ C. Kebalikannya tidak selalu benar.'))}
+var P=[['hujan turun','tanah basah'],['Rani belajar','Rani lulus'],['lampu menyala','listrik hidup'],['Dodi rajin','Dodi naik kelas']];
+for(i=0;i<4;i++){var p=P[i];L.push(mk('Jika '+p[0]+', maka '+p[1]+'. Diketahui tidak benar bahwa '+p[1]+'. Kesimpulan:','Tidak benar bahwa '+p[0],[p[0],p[1],'Tidak dapat disimpulkan'],'Modus tollens: p → q dan ¬q, maka ¬p.'))}
+var NM=[['Ani','Budi','Cici','Dedi'],['Rina','Sari','Tono','Umar'],['Andi','Beni','Citra','Dina'],['Eko','Fani','Gita','Hadi']];
+for(i=0;i<4;i++){var m=NM[i];L.push(mk(m[0]+' lebih tinggi dari '+m[1]+'. '+m[1]+' lebih tinggi dari '+m[2]+'. '+m[3]+' lebih pendek dari '+m[2]+'. Siapa yang paling pendek?',m[3],[m[0],m[1],m[2]],'Urutan dari tertinggi: '+m[0]+' > '+m[1]+' > '+m[2]+' > '+m[3]+'. Paling pendek: '+m[3]+'.'))}
+return L}
+// ---------- Matematika ----------
+function mat(){var L=[],i;
+for(i=0;i<30;i++){var t=i%8,q,ans,ex;
+if(t==0){var p=[10,15,20,25,30,40][ri(0,5)],n=20*ri(3,20);ans=p*n/100;q='Berapa '+p+'% dari '+f(n)+'?';ex=p+'/100 × '+f(n)+' = '+f(ans)+'.'}
+if(t==1){var h=20000*ri(2,10),d=[10,20,25,30,40][ri(0,4)];ans=h*(100-d)/100;q='Sebuah tas berharga Rp'+f(h)+' didiskon '+d+'%. Berapa harga yang dibayar (Rp)?';ex='Bayar = '+(100-d)+'% × '+f(h)+' = '+f(ans)+'.'}
+if(t==2){var v=ri(4,15)*10,tm=ri(2,6);ans=v*tm;q='Mobil melaju '+v+' km/jam selama '+tm+' jam. Jarak tempuhnya (km)?';ex='s = v × t = '+v+' × '+tm+' = '+ans+' km.'}
+if(t==3){var a=ri(1,4),b=a+ri(1,3),k=ri(3,9);ans=a*k;q='Uang Rp'+f((a+b)*k*1000)+' dibagi dengan perbandingan '+a+' : '+b+'. Bagian terkecil (Rp)?';ans=a*k*1000;ex='Total bagian '+(a+b)+', tiap bagian Rp'+f(k*1000)+'. Terkecil = '+a+' × '+f(k*1000)+' = '+f(ans)+'.'}
+if(t==4){var a=ri(2,7),x=ri(2,12),b=ri(1,15);ans=x;q='Jika '+a+'x + '+b+' = '+(a*x+b)+', maka nilai x adalah …';ex=a+'x = '+(a*x+b)+' − '+b+' = '+(a*x)+', sehingga x = '+x+'.'}
+if(t==5){var m=ri(60,80),dl=ri(2,5);ans=m+5*dl;q='Rata-rata 4 nilai adalah '+m+'. Setelah ditambah satu nilai, rata-ratanya menjadi '+(m+dl)+'. Nilai yang ditambahkan adalah …';ex='Total baru 5 × '+(m+dl)+' = '+(5*(m+dl))+'; total lama 4 × '+m+' = '+(4*m)+'. Selisih = '+ans+'.'}
+if(t==6){var d=2*ri(2,9),s=d+2*ri(5,20);ans=(s+d)/2;q='Jumlah dua bilangan adalah '+s+' dan selisihnya '+d+'. Bilangan yang lebih besar adalah …';ex='(jumlah + selisih) / 2 = ('+s+' + '+d+') / 2 = '+ans+'.'}
+if(t==7){var b=[3,4,5,6][ri(0,3)],a=ri(1,b-1),n=b*ri(4,12);ans=a*n/b;q=a+'/'+b+' dari '+n+' adalah …';ex=n+' ÷ '+b+' × '+a+' = '+ans+'.'}
+L.push(mk(q,f(ans),nw(ans),ex))}
+return L}
+// ---------- Bahasa Indonesia ----------
+function ind(){var L=[],i,B=[["analisis","analisa"],["apotek","apotik"],["aktif","aktip"],["objek","obyek"],["risiko","resiko"],["nasihat","nasehat"],["kualitas","kwalitas"],["izin","ijin"],["silakan","silahkan"],["standar","standard"],["hakikat","hakekat"],["praktik","praktek"]];
+var bb=sh(B);for(i=0;i<10;i++){var o=B.filter(function(x){return x!==bb[i]}).map(function(x){return x[1]});L.push(mk('Kata baku yang benar adalah …',bb[i][0],sh(o),'Bentuk baku menurut KBBI: "'+bb[i][0]+'", bukan "'+bb[i][1]+'".'))}
+var S=[["gigih","tekun"],["lazim","umum"],["arif","bijaksana"],["mufakat","sepakat"],["kikir","pelit"],["fasih","lancar"],["cermat","teliti"],["rancu","kacau"],["lugas","apa adanya"],["adil","tidak berat sebelah"]];
+var ss=sh(S);for(i=0;i<10;i++){var o=S.filter(function(x){return x!==ss[i]}).map(function(x){return x[1]});L.push(mk('Sinonim kata "'+ss[i][0]+'" adalah …',ss[i][1],sh(o),'"'+ss[i][0]+'" bermakna sama dengan "'+ss[i][1]+'".'))}
+var A=[["rajin","malas"],["kuno","modern"],["ramah","ketus"],["abstrak","konkret"],["mahir","awam"],["transparan","tertutup"],["vertikal","horizontal"],["minor","mayor"],["jujur","curang"],["murah hati","kikir"]];
+var aa=sh(A);for(i=0;i<10;i++){var o=A.filter(function(x){return x!==aa[i]}).map(function(x){return x[1]});L.push(mk('Antonim kata "'+aa[i][0]+'" adalah …',aa[i][1],sh(o),'Lawan makna "'+aa[i][0]+'" adalah "'+aa[i][1]+'".'))}
+return sh(L)}
+// ---------- English ----------
+function eng(){var L=[],i,S=[["huge","enormous"],["rapid","quick"],["difficult","hard"],["begin","commence"],["buy","purchase"],["tired","exhausted"],["smart","intelligent"],["help","assist"],["silent","quiet"],["choose","select"]];
+var ss=sh(S);for(i=0;i<10;i++){var o=S.filter(function(x){return x!==ss[i]}).map(function(x){return x[1]});L.push(mk('Choose the synonym of "'+ss[i][0]+'".',ss[i][1],sh(o),'"'+ss[i][0]+'" and "'+ss[i][1]+'" have similar meanings.'))}
+var A=[["ancient","modern"],["expand","shrink"],["generous","stingy"],["victory","defeat"],["accept","reject"],["scarce","abundant"],["brave","cowardly"],["increase","decrease"]];
+var aa=sh(A);for(i=0;i<8;i++){var o=A.filter(function(x){return x!==aa[i]}).map(function(x){return x[1]});L.push(mk('Choose the antonym of "'+aa[i][0]+'".',aa[i][1],sh(o),'"'+aa[i][0]+'" is the opposite of "'+aa[i][1]+'".'))}
+var G=[["She ___ to school every day.","goes",["go","going","gone"],"Subjek tunggal orang ketiga + simple present: tambahkan -es/-s."],
+["They ___ football when it started to rain.","were playing",["played","play","are playing"],"Past continuous untuk kegiatan yang sedang berlangsung ketika kejadian lain terjadi."],
+["If I ___ rich, I would travel the world.","were",["am","will be","have been"],"Conditional type 2 (pengandaian): if + past (were), would + V1."],
+["I have lived here ___ 2015.","since",["for","during","at"],"Since dipakai dengan titik waktu (2015); for dengan durasi."],
+["He has ___ finished his homework.","already",["ago","tomorrow","last"],"Present perfect cocok dengan already."],
+["The book ___ by millions of people.","is read",["reads","read","is reading"],"Passive voice present: is/are + past participle."],
+["If it rains tomorrow, we ___ at home.","will stay",["stayed","would stay","had stayed"],"Conditional type 1: if + present, will + V1."],
+["She is ___ than her sister.","taller",["tallest","more tall","most tall"],"Kata sifat pendek membentuk comparative dengan -er."],
+["Neither the teacher nor the students ___ present.","were",["was","is","has been"],"Pada neither…nor, kata kerja mengikuti subjek terdekat (students, jamak)."],
+["I wish I ___ more time yesterday.","had had",["had","have","would have"],"Penyesalan masa lalu: wish + past perfect."],
+["By the time we arrived, the movie ___.","had started",["started","has started","starts"],"Past perfect untuk kejadian yang lebih dulu dari kejadian lampau lain."],
+["She asked me where ___.","I lived",["did I live","I do live","do I live"],"Indirect question memakai urutan kalimat biasa dan tense bergeser ke past."]];
+G.forEach(function(g){L.push(mk(g[0],g[1],g[2],g[3]))});
+return sh(L)}
+// ---------- app ----------
+var C=[{id:'tps',n:'TPS',d:'Pola bilangan & penalaran logika',s:11,g:tps},{id:'ind',n:'Literasi Bahasa Indonesia',d:'Kata baku, sinonim, antonim',s:22,g:ind},{id:'eng',n:'Literasi Bahasa Inggris',d:'Synonym, antonym, grammar',s:33,g:eng},{id:'mat',n:'Penalaran Matematika',d:'Persen, perbandingan, aljabar, kecepatan',s:44,g:mat}];
+var xp=0,cur=null,qs=[],ix=0,ans=[],done=false,app=document.getElementById('app');
+function hdr(){return '<h1>Latihan Soal UTBK</h1><p class="sub">30 soal per kategori · <span class="xp">'+xp+' XP</span></p>'}
+function home(){cur=null;var h=hdr()+'<div class="grid">';C.forEach(function(c,k){h+='<button class="card cat" onclick="start('+k+')"><i class="ic">'+['🧩','📖','🌍','🧮'][k]+'</i><b>'+c.n+'</b><span>'+c.d+'</span><br><span>30 soal · +10 XP tiap benar</span></button>'});app.innerHTML=h+'</div><p class="sub" style="margin-top:18px">Soal disusun sebagai latihan umum, bukan soal UTBK resmi. XP tidak tersimpan setelah halaman dimuat ulang.</p>'}
+function start(k){cur=C[k];R=rng(cur.s);qs=cur.g();ix=0;ans=[];done=false;show()}
+function show(){var q=qs[ix],h=hdr()+'<div class="card"><div class="row" style="margin:0"><b>'+cur.n+'</b><span class="sub" style="margin:0">Soal '+(ix+1)+' / '+qs.length+'</span></div><div class="bar"><i style="width:'+(ix/qs.length*100)+'%"></i></div><p style="font-weight:600">'+q.q+'</p>';
+q.o.forEach(function(o,j){var c='';if(done){if(j==q.a)c=' ok';else if(j==ans[ix])c=' no'}h+='<button class="opt'+c+'" '+(done?'disabled':'')+' onclick="pick('+j+')">'+String.fromCharCode(65+j)+'. '+o+'</button>'});
+if(done)h+='<div class="ex"><b>'+(ans[ix]==q.a?'Benar! +10 XP':'Kurang tepat.')+'</b> '+q.e+'</div><div class="row"><button class="btn o" onclick="home()">Keluar</button><button class="btn" onclick="nxt()">'+(ix==qs.length-1?'Lihat hasil':'Lanjut')+'</button></div>';
+app.innerHTML=h+'</div>'}
+var tot=0,okc=0;function pick(j){if(done)return;ans[ix]=j;done=true;tot++;if(j==qs[ix].a){xp+=10;okc++}upd();show()}
+function upd(){var b=['Beginner','Explorer','Fighter','Master','UTBK Legend'],t=[0,100,300,600,1000],k=0;t.forEach(function(v,i){if(xp>=v)k=i});document.getElementById('sx').textContent=xp;document.getElementById('sd').textContent=tot;document.getElementById('sa').textContent=(tot?Math.round(okc/tot*100):0)+'%';document.getElementById('sb').textContent=b[k]}
+function nxt(){if(ix==qs.length-1)return res();ix++;done=false;show()}
+function res(){var b=0;qs.forEach(function(q,i){if(ans[i]==q.a)b++});var h=hdr()+'<div class="card" style="text-align:center"><div class="sub">Nilai '+cur.n+'</div><div class="big">'+Math.round(b/qs.length*100)+'</div><p><span class="g">Benar: '+b+'</span> · <span class="r">Salah: '+(qs.length-b)+'</span></p><div class="row" style="justify-content:center"><button class="btn" onclick="start('+C.indexOf(cur)+')">Ulangi</button><button class="btn o" onclick="home()">Kategori lain</button></div></div><div class="card" style="margin-top:12px"><b>Pembahasan</b>';
+qs.forEach(function(q,i){var ok=ans[i]==q.a;h+='<div class="rv"><div class="t">'+(i+1)+'. '+q.q+'</div><div class="'+(ok?'g':'r')+'">Jawaban Anda: '+q.o[ans[i]]+(ok?' ✓':' ✗')+'</div>'+(ok?'':'<div class="g">Jawaban benar: '+q.o[q.a]+'</div>')+'<div>'+q.e+'</div></div>'});
+app.innerHTML=h+'</div>'}
+var WA='https://wa.me/62856112794';
+function wa(t){window.open(WA+'?text='+encodeURIComponent(t),'_blank','noopener')}
+function bind(el,fn,hint){el.classList.add('go');el.tabIndex=0;el.setAttribute('role','link');var s=document.createElement('div');s.className='hint';s.textContent=hint;el.appendChild(s);el.onclick=fn;el.onkeydown=function(e){if(e.key=='Enter'||e.key==' '){e.preventDefault();fn()}}}
+var F=document.querySelectorAll('#fitur .card');
+bind(F[0],function(){wa('Halo Arah UTBK, saya ingin konsultasi.')},'Chat WhatsApp →');
+bind(F[1],function(){wa('Halo Arah UTBK, saya ingin tahu program mentoring.')},'Tanya mentoring →');
+bind(F[2],function(){location.hash='latihan'},'Mulai latihan →');
+bind(F[3],function(){location.hash='progress'},'Lihat progres →');
+var PN=['Free','Premium Basic','Pro','Elite'];
+document.querySelectorAll('#paket .card').forEach(function(el,i){bind(el,i?function(){wa('Halo Arah UTBK, saya tertarik paket '+PN[i]+'. Boleh minta detail dan harganya?')}:function(){location.hash='latihan'},i?'Tanya paket via WhatsApp →':'Coba gratis →')});
+home();
+</script>
+</body>
+</html>
